@@ -7,7 +7,8 @@
 ## 装
 
 ```bash
-git clone <this repo> && cd wechat-channels-publisher-skill
+git clone https://github.com/michalflowers245-alt/wechat-channels-publisher.git
+cd wechat-channels-publisher
 bash scripts/build.sh          # 编译 bin/list_windows、bin/click、bin/scroll
 ```
 
