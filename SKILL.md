@@ -1,5 +1,6 @@
 ---
 name: wechat-channels-publisher
+user-invocable: true
 description: 在 macOS 上用豆包浏览器（Chromium）的微信视频号助手自动发布视频与图文：上传本地文件、填标题/描述、逐张加图、清背景音乐、发表并回查。适用于用户说“发视频号/发图文/把这条发出去”且本机用豆包浏览器登录视频号助手的场景。
 ---
 
