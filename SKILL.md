@@ -16,6 +16,7 @@ description: 在 macOS 上用豆包浏览器（Chromium）的微信视频号助�
 
 ## 前置检查（每次必做）
 
+0. `bash scripts/preflight.sh`：一次性检查**锁屏 / 浮窗 / 浏览器窗口**，退出码非 0 就别继续。屏幕锁定时模拟点击和截图都到不了网页，整轮白跑。
 1. `scripts/build.sh` 编译好 `click` / `scroll` / `list` 三个小工具（只需一次）。
 2. 用 `scripts/list_windows.swift` 或 `list` 确认豆包浏览器窗口存在；窗口可能被挪到屏幕外，先 `scripts/bring_window.sh` 归位到 `(0,33)`、`1728×961`。
 3. **遮挡是最大的坑**：DeepSeek Harness 或豆包 App 的窗口浮在最上层时，坐标点击会落到它们身上，表现为“点了没反应”。开工前把 Harness 窗口移到屏幕外（`y=1100`）或最小化，把豆包 App `visible=false`；收尾再还原。
